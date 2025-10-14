@@ -124,7 +124,7 @@ In case the design should be placed on an interchangeable region that is not the
 
 ## Practical Example
 
-This section will explore the example projects _partialReconfigurationDemo and _partialReconfigurationShiftDemo_ available in Demos.zip. Both deploy counters to create outputs pulsing at various speeds to differentiate the modules. These can be easily visualized with LEDs on the IO pins of the board.
+This section will explore the example projects _partialReconfigurationDemo_ and _partialReconfigurationShiftDemo_ available in Demos.zip. Both deploy counters to create outputs pulsing at various speeds to differentiate the modules. These can be easily visualized with LEDs on the IO pins of the board.
 
 The _partialReconfigurationDemo_ demonstrates the fact that PRT does not need a static region, all regions are dynamic and equal.
 
