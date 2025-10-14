@@ -6,12 +6,11 @@ Demonstration projects _partialReconfigurationDemo_ and _partialReconfigurationS
 
 ## Installation of the PartialReconfigurationTool
 
-PRT was created to provide a toolchain for partial reconfiguration on FABulous, it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous, but will also work with the stable branch. Yosys and nextpnr installations are also required for synthesis, placing and routing.
+PRT was created to provide a toolchain for partial reconfiguration on FABulous, it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous, but will also work with the stable branch. Yosys (https://github.com/YosysHQ/yosys) and nextpnr (https://github.com/YosysHQ/nextpnr) installations are also required for synthesis, placing and routing.
 
 The PRT can be installed by just cloning this GitHub repository.
 
-In case a user wants to use the capabilities of the PRT to directly write bitstreams to a serial-connected FPGA, the installation of a bitstream writing tool is required. PRT was written to be compatible with the 
-FABulous\_board project. It is to be installed into a FABulous\_board folder of the PRT tool. The execution file is expected at
+In case a user wants to use the capabilities of the PRT to directly write bitstreams to a serial-connected FPGA, the installation of a bitstream writing tool is required. PRT was written to be compatible with the FABulous\_board project (https://github.com/FPGA-Research/FABulous_board). It is to be installed into a FABulous\_board folder of the PRT tool. The execution file is expected at
 
 _PartialReconfigurationTool/FABulous\_board/software/board.py_.
 
