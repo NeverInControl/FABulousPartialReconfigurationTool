@@ -6,7 +6,7 @@ Demonstration projects _partialReconfigurationDemo_ and _partialReconfigurationS
 
 ## Installation of the PartialReconfigurationTool
 
-PRT was created to provide a toolchain for partial reconfiguration on FABulous, it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous, but will also work with the stable branch. Yosys (https://github.com/YosysHQ/yosys) and nextpnr (https://github.com/YosysHQ/nextpnr) installations are also required for synthesis, placing and routing.
+PRT was created to provide a toolchain for partial reconfiguration on FABulous (https://github.com/FPGA-Research/FABulous), it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous, but will also work with the stable branch. Yosys (https://github.com/YosysHQ/yosys) and nextpnr (https://github.com/YosysHQ/nextpnr) installations are also required for synthesis, placing and routing.
 
 The PRT can be installed by just cloning this GitHub repository.
 
@@ -52,7 +52,7 @@ A transit path is a list of connections and wires that belong to a region other 
 
 Every transit path has its own block, beginning with _TransitPathBegin, \<RegionOfOwnership\>_ and ending with _TransitPathEnd_. There is one of these blocks for every single path, as many blocks as necessary. Inside is just a list of connection points with coordinates and names.
 
-For ease of use, these paths can be computed by external router programs using the pips.txt file. A transit path only needs to include wires up to the one crossing the region boundary, all following connection points can be discarded as they already belong to the correct region.
+For ease of use, these paths can be computed by external router programs using the pips.txt file (e.g. PathFinder from https://github.com/NeverInControl/FABulousTinyToolbox). A transit path only needs to include wires up to the one crossing the region boundary, all following connection points can be discarded as they already belong to the correct region.
 
 ### Interchangeable Regions
 
