@@ -1,12 +1,10 @@
 # PartialReconfigurationTool Usage
 
-This chapter talks about the **PartialReconfigurationTool** (PRT). The following sections will describe how to install the PRT, the setup of a new project, how compatible user code is to be written and lastly the capabilities and commands of the PRT to write that user code to the FPGA, taking advantage of PR.
-
-Demonstration projects _partialReconfigurationDemo_ and _partialReconfigurationShiftDemo_ are provided as examples of the capabilities of the PRT and a guideline on how features are implemented correctly. These sample projects were made with the current development branch of FABulous and might not be compatible with the main release. They are designed for the **MPW2** FABulous chip and can be written to that chip using the _FABulous\_board_ project without modifications.
+Demonstration projects _partialReconfigurationDemo_ and _partialReconfigurationShiftDemo_ are provided as examples of the capabilities of the PRT and a guideline on how features are implemented correctly. These sample projects were made with the current development branch of FABulous at the time of writing and might not be compatible with the main release. They are designed for the **MPW2** FABulous chip and can be written to that chip using the _FABulous\_board_ project without modifications.
 
 ## Installation of the PartialReconfigurationTool
 
-PRT was created to provide a toolchain for partial reconfiguration on FABulous (https://github.com/FPGA-Research/FABulous), it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous, but will also work with the stable branch. Yosys (https://github.com/YosysHQ/yosys) and nextpnr (https://github.com/YosysHQ/nextpnr) installations are also required for synthesis, placing and routing.
+PRT was created to provide a toolchain for partial reconfiguration on FABulous (https://github.com/FPGA-Research/FABulous), it only works with FABulous and expects an installed FABulous instance. This tool was developed for the current development branch of FABulous at the time of writing, but will also work with the stable branch. Yosys (https://github.com/YosysHQ/yosys) and nextpnr (https://github.com/YosysHQ/nextpnr) installations are also required for synthesis, placing and routing.
 
 The PRT can be installed by just cloning this GitHub repository.
 
